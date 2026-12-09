@@ -3,39 +3,38 @@
   <channel>
     <title>Follo</title>
     <item>
-      <title>1.8.5</title>
-      <pubDate>Wed, 09 Dec 2026 06:07:05 GMT</pubDate>
-      <link>https://github.com/hnaht95/follo-dist/releases/tag/v1.8.5</link>
-      <sparkle:version>18</sparkle:version>
-      <sparkle:shortVersionString>1.8.5</sparkle:shortVersionString>
+      <title>1.8.6</title>
+      <pubDate>Wed, 09 Dec 2026 07:16:50 GMT</pubDate>
+      <link>https://github.com/hnaht95/follo-dist/releases/tag/v1.8.6</link>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>1.8.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h3>Có gì mới trong 1.8.5</h3>
-<p><b>Cửa sổ ôm đúng ảnh 1:1 khi mới mở app</b></p>
+<h3>Có gì mới trong 1.8.6</h3>
+<p><b>Settings gọn hơn</b></p>
 <ul>
-<li>Mở Follo khi máy ảnh đã cắm sẵn và đang đặt tỉ lệ 1:1 (hoặc tỉ lệ khác 3:2), cửa sổ giờ ôm theo đúng dáng ảnh. Trước đây cửa sổ đứng ở dáng 3:2, ảnh vuông nằm giữa hai dải đen.</li>
-<li>Nguyên nhân: khung hình đầu tiên tới đúng lúc cửa sổ đang tự chỉnh về dáng mặc định, và lần chỉnh theo dáng thật bị bỏ qua.</li>
+<li>Thẻ About không còn icon ở trên: phiên bản và dòng mô tả là một mục "Follo" ở cuối danh sách.</li>
+<li>Khung Settings trên Mac cao vừa đủ thẻ dài nhất thay vì cố định, nên không còn khoảng trống lớn bên dưới, và giữ nguyên chiều cao khi chuyển thẻ.</li>
 </ul>
-<p><b>Bỏ tooltip</b></p>
+<p><b>Công tắc sạch hơn</b></p>
 <ul>
-<li>Không còn chữ gợi ý hiện ra khi để chuột trên các nút. Nhãn cho VoiceOver vẫn giữ.</li>
+<li>Bỏ hai dấu xám mờ trên rãnh công tắc ở mọi nơi trong app. Tắt: nút tối có chấm, bên trái. Bật: nút vàng có vạch, bên phải.</li>
 </ul>
-<p>Đang dùng 1.8.4 thì bấm "Update to 1.8.5" ở trang chủ (hoặc Install trong Settings → About), Follo tự tải, cài và mở lại. Đang dùng 1.8.1 – 1.8.3 thì nút đó mở trình duyệt tải dmg: cài tay một lần, từ đó về sau Follo tự cài.</p>
+<p>Đang dùng 1.8.4 hoặc 1.8.5 thì bấm "Update to 1.8.6" ở trang chủ (hoặc Install trong Settings → About), Follo tự tải, cài và mở lại. Đang dùng 1.8.1 – 1.8.3 thì nút đó mở trình duyệt tải dmg: cài tay một lần, từ đó về sau Follo tự cài.</p>
 <h3>Đã kiểm tra</h3>
 <ul>
 <li>46 test tự động.</li>
-<li>Với máy ảnh giả lập: mở lại app nhiều lần khi live view là 1:1, 3:2 và ảnh dọc, lần nào cửa sổ cũng ôm đúng dáng ảnh.</li>
+<li>Trên bản thử: cả bốn thẻ Settings giữ nguyên vị trí khi chuyển thẻ; công tắc ở Settings và bảng Live View.</li>
 <li>Bản tải về: chữ ký Developer ID, notarize, và chữ ký cập nhật của file zip.</li>
 </ul>
 <h3>Chưa kiểm tra / đã biết</h3>
 <ul>
-<li>Sửa cửa sổ ôm ảnh 1:1 chưa thử với máy ảnh thật.</li>
-<li>Đây là bản đầu tiên được tự cài qua feed công khai (từ 1.8.4); trước đó mới thử với feed trên máy.</li>
-<li>Dừng Focus Bracket bằng nút chụp (từ 1.8.3) vẫn chưa thử trên máy ảnh thật.</li>
+<li>Khi chọn kiểu đặt tên Custom, thẻ Photos có thêm một mục nên khung Settings cao thêm một mục ở mọi thẻ.</li>
+<li>Sửa cửa sổ ôm ảnh 1:1 (1.8.5) và dừng Focus Bracket bằng nút chụp (1.8.3) vẫn chưa thử trên máy ảnh thật.</li>
 <li>Bản iPad chỉ mới build, chưa chạy thử.</li>
 </ul>
       ]]></description>
-      <enclosure url="https://github.com/hnaht95/follo-dist/releases/download/v1.8.5/Follo-macOS.zip" sparkle:edSignature="PdWmXU6K63nDD0ybfcNGWYnXCeYIyCQ81Ubx4l6XiXG2puLsi12Em6VpzPKOwNqyBlIaOf0lx3pSNJ5OFsG9Dw==" length="7409667" type="application/octet-stream"/>
+      <enclosure url="https://github.com/hnaht95/follo-dist/releases/download/v1.8.6/Follo-macOS.zip" sparkle:edSignature="U48kQygiSOFjQObVtD8jJ1NlClZCRoyr0y1cHFXa1nHFNlV5IAFdU6+fZctlE0v8EIZ0R7ztfjWZCMKPFgivDQ==" length="7419675" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
