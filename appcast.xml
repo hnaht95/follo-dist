@@ -3,44 +3,39 @@
   <channel>
     <title>Follo</title>
     <item>
-      <title>1.8.4</title>
-      <pubDate>Wed, 09 Dec 2026 04:49:23 GMT</pubDate>
-      <link>https://github.com/hnaht95/follo-dist/releases/tag/v1.8.4</link>
-      <sparkle:version>17</sparkle:version>
-      <sparkle:shortVersionString>1.8.4</sparkle:shortVersionString>
+      <title>1.8.5</title>
+      <pubDate>Wed, 09 Dec 2026 06:07:05 GMT</pubDate>
+      <link>https://github.com/hnaht95/follo-dist/releases/tag/v1.8.5</link>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>1.8.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h3>Có gì mới trong 1.8.4</h3>
-<p><b>Follo tự cài bản cập nhật</b></p>
+<h3>Có gì mới trong 1.8.5</h3>
+<p><b>Cửa sổ ôm đúng ảnh 1:1 khi mới mở app</b></p>
 <ul>
-<li>Từ bản này, bấm "Update to …" ở trang chủ (hoặc Install trong Settings → About) là Follo tự tải bản mới, kiểm chữ ký, thay app và mở lại. Không còn phải tải file từ trình duyệt rồi kéo vào Applications.</li>
-<li>Bảng cập nhật hiện ghi chú của bản mới trước khi cài.</li>
-<li>Follo vẫn chỉ hỏi bản mới mỗi ngày một lần và không tải gì trước khi bạn bấm.</li>
+<li>Mở Follo khi máy ảnh đã cắm sẵn và đang đặt tỉ lệ 1:1 (hoặc tỉ lệ khác 3:2), cửa sổ giờ ôm theo đúng dáng ảnh. Trước đây cửa sổ đứng ở dáng 3:2, ảnh vuông nằm giữa hai dải đen.</li>
+<li>Nguyên nhân: khung hình đầu tiên tới đúng lúc cửa sổ đang tự chỉnh về dáng mặc định, và lần chỉnh theo dáng thật bị bỏ qua.</li>
 </ul>
-<p><b>Đặt tên ảnh: Tên - Số</b></p>
+<p><b>Bỏ tooltip</b></p>
 <ul>
-<li>Mọi kiểu đặt tên của Follo (Session, Date, Custom) giờ là "Ring - 1", "Ring - 2"…: dấu gạch ngang, số không đệm 0. Trước đây là "Ring_001". Ảnh RAW và JPEG của cùng một tấm dùng chung một số.</li>
-<li>Ảnh stack đặt theo thứ tự lần stack: "Ring - 1 - Stacked", "Ring - 2 - Stacked". Chỉ ảnh đã stack mới có chữ "Stacked".</li>
-<li>Thư mục đã có ảnh đặt kiểu cũ ("Ring_004") thì số vẫn nối tiếp: tấm sau là "Ring - 5".</li>
-<li>Tên do Follo đặt dùng đuôi viết thường (.jpg, .arw). Để tên theo máy ảnh thì giữ nguyên như máy ghi (DSC01234.JPG), ảnh stack cũng giữ kiểu tên cũ.</li>
+<li>Không còn chữ gợi ý hiện ra khi để chuột trên các nút. Nhãn cho VoiceOver vẫn giữ.</li>
 </ul>
-<p>Đang dùng 1.8.1 – 1.8.3 thì Follo báo bản này bằng nút "Update to 1.8.4", bấm sẽ mở trình duyệt tải dmg như trước: cần cài tay một lần này, từ 1.8.4 trở đi Follo tự cài. Bản 1.8.0 trở về trước cần tự tải.</p>
+<p>Đang dùng 1.8.4 thì bấm "Update to 1.8.5" ở trang chủ (hoặc Install trong Settings → About), Follo tự tải, cài và mở lại. Đang dùng 1.8.1 – 1.8.3 thì nút đó mở trình duyệt tải dmg: cài tay một lần, từ đó về sau Follo tự cài.</p>
 <h3>Đã kiểm tra</h3>
 <ul>
 <li>46 test tự động.</li>
-<li>Tự cài cập nhật: một bản thử cũ đọc feed trên máy, tải bản mới, kiểm chữ ký, thay app và mở lại đúng phiên bản mới.</li>
-<li>Với máy ảnh giả lập: kiểu Custom ra "Ring - 6", "Ring - 7", "Ring - 8" nối tiếp sau năm ảnh đặt kiểu cũ; kiểu Date ra "2026-12-09 - 7", "- 8" sau các ảnh cũ dùng dấu gạch dưới, và ảnh stack "2026-12-09 - 1 - Stacked".</li>
-<li>Bản tải về: chữ ký Developer ID, notarize, Gatekeeper, và chữ ký cập nhật của file zip.</li>
+<li>Với máy ảnh giả lập: mở lại app nhiều lần khi live view là 1:1, 3:2 và ảnh dọc, lần nào cửa sổ cũng ôm đúng dáng ảnh.</li>
+<li>Bản tải về: chữ ký Developer ID, notarize, và chữ ký cập nhật của file zip.</li>
 </ul>
 <h3>Chưa kiểm tra / đã biết</h3>
 <ul>
-<li>Tự cài mới thử với bản thử và feed trên máy; lần cập nhật thật đầu tiên qua feed công khai sẽ là từ 1.8.4 lên bản kế tiếp.</li>
-<li>Follo chạy thẳng từ ổ đĩa dmg (chưa kéo vào Applications) thì không tự cài được.</li>
+<li>Sửa cửa sổ ôm ảnh 1:1 chưa thử với máy ảnh thật.</li>
+<li>Đây là bản đầu tiên được tự cài qua feed công khai (từ 1.8.4); trước đó mới thử với feed trên máy.</li>
 <li>Dừng Focus Bracket bằng nút chụp (từ 1.8.3) vẫn chưa thử trên máy ảnh thật.</li>
 <li>Bản iPad chỉ mới build, chưa chạy thử.</li>
 </ul>
       ]]></description>
-      <enclosure url="https://github.com/hnaht95/follo-dist/releases/download/v1.8.4/Follo-macOS.zip" sparkle:edSignature="IfAudySxFZuLLs1qzI/GqTZS9CCm75Kj6lwFMlRxnFAaLmxV/U0QR1hbP5/v2LrURo/AasNLAr33tVnXr7CiAA==" length="7448504" type="application/octet-stream"/>
+      <enclosure url="https://github.com/hnaht95/follo-dist/releases/download/v1.8.5/Follo-macOS.zip" sparkle:edSignature="PdWmXU6K63nDD0ybfcNGWYnXCeYIyCQ81Ubx4l6XiXG2puLsi12Em6VpzPKOwNqyBlIaOf0lx3pSNJ5OFsG9Dw==" length="7409667" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
